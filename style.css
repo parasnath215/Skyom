@@ -733,3 +733,295 @@ h1, h2, h3, h4, h5, h6, p, span, a, button {
     min-height: 250px;
   }
 }
+
+/* ==========================================================================
+   AWARDS SLIDING CAROUSEL (LEGACY HTML PAGES)
+   ========================================================================== */
+.awards-carousel-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.awards-carousel-viewport {
+  overflow: hidden;
+  width: 100%;
+  padding: 0.5rem 0 0.75rem;
+}
+
+.awards-carousel-track {
+  display: flex;
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.awards-carousel-slide {
+  flex: 0 0 33.3333%;
+  padding: 0 0.85rem;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1023px) {
+  .awards-carousel-slide {
+    flex: 0 0 50%;
+  }
+}
+
+@media (max-width: 639px) {
+  .awards-carousel-slide {
+    flex: 0 0 100%;
+    padding: 0 0.25rem;
+  }
+}
+
+.awards-carousel-slide .award-img-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  padding: 1.5rem;
+  background: var(--color-surface, #1a1815);
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  border-radius: 8px;
+}
+
+.award-img-stage {
+  width: 100%;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  background: rgba(8, 8, 8, 0.45);
+  border-radius: 6px;
+  padding: 0.5rem;
+  overflow: hidden;
+}
+
+.award-img-stage img {
+  max-height: 100%;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.award-img-meta {
+  text-align: center;
+  width: 100%;
+  border-top: 1px solid rgba(201, 169, 110, 0.15);
+  padding-top: 1rem;
+}
+
+.award-img-kicker {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--color-gold, #c9a96e);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  margin-bottom: 0.45rem;
+}
+
+.award-img-title {
+  font-family: var(--font-display, 'Cormorant Garamond', Georgia, serif);
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: var(--color-ivory, #f5f0e8);
+  line-height: 1.4;
+  margin: 0;
+}
+
+.awards-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.awards-nav-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(20, 19, 17, 0.9);
+  border: 1px solid rgba(201, 169, 110, 0.45);
+  color: var(--color-gold, #c9a96e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.awards-nav-btn:hover {
+  background: var(--color-gold, #c9a96e);
+  color: #080808;
+}
+
+.awards-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.awards-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: rgba(201, 169, 110, 0.28);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.awards-dot.active {
+  width: 28px;
+  background: var(--color-gold, #c9a96e);
+}
+
+/* ==========================================================================
+   NEWS & PRESS COVERAGE CARDS (LEGACY HTML PAGES)
+   ========================================================================== */
+.news-cards-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.news-feature-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface, #1a1815);
+  border: 1px solid rgba(201, 169, 110, 0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.35s ease, border-color 0.3s ease, box-shadow 0.35s ease;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+.news-feature-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-gold, #c9a96e);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.6);
+}
+
+.news-card-img-stage {
+  width: 100%;
+  height: 300px;
+  background: #080808;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(201, 169, 110, 0.15);
+  overflow: hidden;
+}
+
+.news-card-img-stage img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  transition: transform 0.45s ease;
+}
+
+.news-feature-card:hover .news-card-img-stage img {
+  transform: scale(1.04);
+}
+
+.news-card-body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  text-align: left;
+}
+
+.news-card-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.news-card-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.7rem;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #fbbf24;
+}
+
+.news-card-source {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-gold, #c9a96e);
+}
+
+.news-card-title {
+  font-family: var(--font-display, 'Cormorant Garamond', Georgia, serif);
+  font-size: clamp(1.35rem, 2.2vw, 1.65rem);
+  font-weight: 400;
+  color: var(--color-ivory, #f5f0e8);
+  line-height: 1.32;
+  margin: 0 0 0.85rem 0;
+}
+
+.news-card-desc {
+  font-size: 0.92rem;
+  color: var(--color-ivory-muted, rgba(245, 240, 232, 0.65));
+  line-height: 1.7;
+  margin: 0 0 1.5rem 0;
+  flex: 1;
+  text-align: left !important;
+}
+
+.news-card-footer {
+  border-top: 1px solid rgba(201, 169, 110, 0.15);
+  padding-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.news-read-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-gold, #c9a96e);
+}
+
+@media (max-width: 768px) {
+  .news-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .news-card-img-stage {
+    height: 250px;
+  }
+  .news-card-body {
+    padding: 1.35rem;
+  }
+}

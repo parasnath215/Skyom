@@ -135,15 +135,20 @@ export default function Footer({ onNavigate }) {
               padding: '1.25rem',
               borderRadius: '4px'
             }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--color-gold)', fontSize: '0.82rem', fontWeight: 600, marginBottom: '0.4rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--color-gold)', fontSize: '0.82rem', fontWeight: 600, marginBottom: '0.6rem' }}>
                 <ShieldCheck size={18} />
-                <span>RERA Registered Project</span>
+                <span>UP RERA Registered Projects</span>
               </div>
-              <div style={{ fontSize: '0.82rem', color: 'var(--color-ivory)', fontFamily: 'var(--font-numbers)', fontVariantNumeric: 'lining-nums tabular-nums', fontWeight: 600, letterSpacing: '0.05em' }}>
-                UPRERAPRJ600292/06/2025
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem', fontSize: '0.78rem', color: 'var(--color-ivory)', fontFamily: 'var(--font-numbers)', fontVariantNumeric: 'lining-nums tabular-nums' }}>
+                <div><span style={{ color: 'var(--color-gold)' }}>SKYOM City:</span> UPRERAPRJ600292/06/2025</div>
+                <div><span style={{ color: 'var(--color-gold)' }}>SKYOM Aura:</span> UPRERAPRJ452459/10/2026</div>
+                <div><span style={{ color: 'var(--color-gold)' }}>SKYOM Nova:</span> UPRERAPRJ960284/10/2026</div>
               </div>
-              <div style={{ fontSize: '0.72rem', color: 'var(--color-text-dim)', marginTop: '0.4rem' }}>
-                Registration dated 03.06.2025
+              <div style={{ fontSize: '0.72rem', color: 'var(--color-text-dim)', marginTop: '0.55rem' }}>
+                Portal:{' '}
+                <a href="https://www.up-rera.in" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-gold)', textDecoration: 'underline' }}>
+                  www.up-rera.in
+                </a>
               </div>
             </div>
           </div>

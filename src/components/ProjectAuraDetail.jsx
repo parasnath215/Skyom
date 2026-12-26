@@ -143,7 +143,7 @@ export default function ProjectAuraDetail({ onBack, onOpenEnquiry, onOpenLightbo
               Ongoing Residential Landmark • Mohanlalganj, Lucknow
             </div>
             <span className="project-hero-rera-badge">
-              UP RERA: UPRERAPRJ600292/06/2025
+              UP RERA: UPRERAPRJ452459/10/2026
             </span>
           </div>
 
@@ -175,7 +175,7 @@ export default function ProjectAuraDetail({ onBack, onOpenEnquiry, onOpenLightbo
               Ongoing Residential Landmark • Mohanlalganj, Lucknow
             </div>
             <span className="project-hero-rera-badge">
-              UP RERA: UPRERAPRJ600292/06/2025
+              UP RERA: UPRERAPRJ452459/10/2026
             </span>
           </div>
 
@@ -451,6 +451,46 @@ export default function ProjectAuraDetail({ onBack, onOpenEnquiry, onOpenLightbo
               <p style={{ color: 'var(--color-ivory-muted)', fontSize: '0.9rem', lineHeight: 1.7 }}>
                 An independent luxury landmark located in Mohanlalganj, Lucknow. Residents enjoy landscaped gardens, modern fitness gym, 24/7 multi-tier security, and doorstep conveniences.
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Statutory UP RERA Verification Strip */}
+      <section style={{ padding: 'clamp(3rem, 5vw, 4.5rem) 0', borderTop: '1px solid var(--color-border)', background: '#0c0b0a' }}>
+        <div className="container" style={{ maxWidth: '1050px' }}>
+          <div style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: '1.5rem',
+            background: '#141311',
+            border: '1px solid var(--color-border)',
+            borderRadius: '8px',
+            padding: 'clamp(1.5rem, 3vw, 2.25rem)',
+            boxShadow: '0 16px 36px rgba(0,0,0,0.45)'
+          }}>
+            <div>
+              <div className="section-tag" style={{ margin: '0 0 0.45rem 0', fontSize: '0.72rem', letterSpacing: '0.14em' }}>
+                Statutory UP RERA Verification
+              </div>
+              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.4rem, 3vw, 1.9rem)', color: 'var(--color-ivory)', margin: 0 }}>
+                U.P. RERA Registration No. <span style={{ color: 'var(--color-gold)' }}>UPRERAPRJ452459/10/2026</span>
+              </h3>
+            </div>
+            <div style={{ textAlign: 'left' }}>
+              <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--color-ivory-muted)', marginBottom: '0.25rem' }}>
+                U.P. RERA Website Address
+              </div>
+              <a
+                href="https://www.up-rera.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: 'var(--color-gold)', fontWeight: 600, fontSize: '0.95rem', textDecoration: 'underline' }}
+              >
+                www.up-rera.in
+              </a>
             </div>
           </div>
         </div>

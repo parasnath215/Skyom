@@ -1,26 +1,24 @@
 import React from 'react';
-import { ArrowLeft, ArrowUpRight, ShieldCheck, CheckCircle2, Calendar } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, Newspaper } from 'lucide-react';
 import ContactSection from './ContactSection.jsx';
 
 export default function NewsPage({ onBack }) {
   const newsItems = [
     {
-      title: 'SKYOM City Receives Formal Uttar Pradesh RERA Approval (UPRERAPRJ600292/06/2025)',
-      date: 'June 2025',
-      badge: 'Regulatory Milestone',
-      body: 'The Real Estate Regulatory Authority of Uttar Pradesh has formally issued the project registration certificate for the 50-acre integrated township in Mohanlalganj, Lucknow. Intending purchasers are invited to inspect all sanctioned layout plans.'
+      title: 'SKYOM Group named ‘Most Reliable Developer of 2026’ at Delhi summit',
+      source: 'The Times of India',
+      date: 'December 2026',
+      badge: 'Press Coverage',
+      url: 'https://share.google/fyBCPOpMtIRaxK28v',
+      body: 'SKYOM Group was honored with the "Most Reliable Developer of 2026" award at the Leadership Summit in New Delhi, presented to Director Mr. Akash Singh by Union Minister Shri Nitin Gadkari.'
     },
     {
-      title: 'Phase-1 Internal Roadworks and Underground Power Ducting Initiated at Mohanlalganj',
-      date: 'September 2025',
-      badge: 'Site Progress',
-      body: 'High-speed grading and paving of the 60ft and 40ft arterial avenues have commenced on site. Subterranean conduit channels for electricity, optical fiber, and water lines are progressing in line with our 100% timely delivery benchmark.'
-    },
-    {
-      title: 'SKYOM Honored with "Excellence in Integrated Township Planning" Leadership Award',
-      date: 'November 2025',
-      badge: 'Award Honor',
-      body: 'At the annual Urban Builders Federation Summit, SKYOM was recognized for pioneering 24+ landscaped theme parks and low-density plot segregation in Lucknow’s southern growth corridor.'
+      title: 'Skyom Group Named "Most Trusted Developer of 2026"',
+      source: 'National Press',
+      date: '2026',
+      badge: 'Media Recognition',
+      url: 'https://share.google/qA16LyRsXvqcv18pf',
+      body: 'Skyom Group received the "Most Trusted Developer of 2026" honor during the Viksit Uttar Pradesh ceremony, presented to Director Mr. Akash Singh by Deputy Chief Minister Shri Keshav Prasad Maurya.'
     }
   ];
 
@@ -44,42 +42,56 @@ export default function NewsPage({ onBack }) {
       {/* Header */}
       <section style={{ padding: 'clamp(4rem, 6vw, 6rem) 0 3rem', textAlign: 'center' }}>
         <div className="container" style={{ maxWidth: '850px' }}>
-          <div className="section-tag" style={{ justifyContent: 'center' }}>Official Bulletins</div>
+          <div className="section-tag" style={{ justifyContent: 'center' }}>Press &amp; Media</div>
           <h1 className="section-title">
-            Latest News & <span className="accent-serif">Milestones</span>
+            In The <span className="accent-serif">News</span>
           </h1>
           <p className="section-desc" style={{ margin: '1rem auto 0' }}>
-            Official announcements, construction updates, and corporate releases from the desk of SKYOM.
+            Featured national media coverage, honors, and announcements highlighting SKYOM’s commitment to trust and timely delivery.
           </p>
         </div>
       </section>
 
-      {/* News List */}
+      {/* News Cards Grid */}
       <section style={{ padding: '2rem 0 clamp(5rem, 8vw, 8rem)' }}>
-        <div className="container" style={{ maxWidth: '950px' }}>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+        <div className="container" style={{ maxWidth: '1050px' }}>
+          <div className="news-cards-grid">
             {newsItems.map((item, idx) => (
-              <div 
-                key={idx} 
-                className="glass-card" 
-                style={{ padding: '2.5rem 2rem' }}
+              <a
+                key={idx}
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="news-feature-card"
               >
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-                  <span className="badge-status ongoing">
-                    <span className="pulse-dot" />
-                    {item.badge}
-                  </span>
-                  <span style={{ fontSize: '0.82rem', color: 'var(--color-gold)', fontWeight: 600 }}>{item.date}</span>
+                <div className="news-card-body">
+                  <div className="news-card-meta-row">
+                    <span className="badge-status ongoing">
+                      <span className="pulse-dot" />
+                      {item.badge}
+                    </span>
+                    <span className="news-card-source">
+                      <Newspaper size={13} />
+                      <span>{item.source} • {item.date}</span>
+                    </span>
+                  </div>
+
+                  <h3 className="news-card-title">
+                    {item.title}
+                  </h3>
+
+                  <p className="news-card-desc">
+                    {item.body}
+                  </p>
+
+                  <div className="news-card-footer">
+                    <span className="news-read-link">
+                      <span>Read Full Article</span>
+                      <ArrowUpRight size={15} />
+                    </span>
+                  </div>
                 </div>
-
-                <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.6rem', color: 'var(--color-ivory)', marginBottom: '1rem', lineHeight: 1.3 }}>
-                  {item.title}
-                </h3>
-
-                <p style={{ color: 'var(--color-ivory-muted)', fontSize: '0.95rem', lineHeight: 1.75 }}>
-                  {item.body}
-                </p>
-              </div>
+              </a>
             ))}
           </div>
         </div>

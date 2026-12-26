@@ -425,6 +425,10 @@ export default function ProjectNovaDetail({ onBack, onOpenEnquiry, onOpenLightbo
                   <span style={{ color: 'var(--color-gold)', fontSize: '0.85rem' }}>Promoters:</span>
                   <span style={{ color: 'var(--color-ivory)', fontSize: '0.85rem', textAlign: 'right' }}>Bihani Constructions &amp; Ambalika Construction</span>
                 </div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', borderBottom: '1px solid rgba(255,255,255,0.06)', paddingBottom: '0.6rem' }}>
+                  <span style={{ color: 'var(--color-gold)', fontSize: '0.85rem' }}>U.P. RERA Website:</span>
+                  <a href="https://www.up-rera.in" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--color-gold)', fontSize: '0.85rem', textDecoration: 'underline' }}>www.up-rera.in</a>
+                </div>
               </div>
 
               <button
